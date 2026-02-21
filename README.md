@@ -35,18 +35,6 @@ The web tier communicates with an application tier built using Node.js, which se
 
 Returns transaction records stored in the database.
 
-### Sample Response
-
-```json
-{
-  "result": [
-    {
-      "id": 1,
-      "amount": 400,
-      "description": "groceries"
-    }
-  ]
-}
 
 ## 📸 Proof of Deployment
 
